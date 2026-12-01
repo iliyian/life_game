@@ -1,5 +1,7 @@
 # life_game 重构方案（只设计，不写实现）
 
+> 状态：2026-12-01 已按 P0–P4 落地，提交 `cc62736`；P5 的缩放/平移与 PNG 导出暂缓。
+
 审查对象：`lib/main.dart`（238 行，单文件）· Flutter 3.16 时代工程（2024-01-23 初始提交）
 设计参考：`ui-ux-pro-max` skill（design-system + domain ux/style/color/typography + stack flutter）
 
