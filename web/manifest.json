@@ -1,12 +1,12 @@
 {
-    "name": "life_game",
-    "short_name": "life_game",
+    "name": "Life Game",
+    "short_name": "Life Game",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#0A0A0B",
+    "theme_color": "#0A0A0B",
+    "description": "A minimal Conway's Game of Life built with Flutter.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
