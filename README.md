@@ -45,3 +45,16 @@ test/                       引擎、控制器、Widget 测试
 - 主控：运行 / 暂停、单步、撤销
 - 工具：随机、预设、边界环绕、清空、设置
 - 设置：速度滑杆、网格尺寸、边界模式
+
+## 部署
+
+- 正式站 `life-game.iliyian.com` 由 nginx 直接 serve，`root` 指向本仓库的 `build/web`：
+  ```bash
+  flutter build web --release --base-href /
+  ```
+- Canvas 预览是另一份构建，`base href` 必须指到 Canvas 子路径，不能和正式站共用：
+  ```bash
+  flutter build web --release \
+    --base-href /__openclaw__/canvas/documents/life-game/
+  ```
+  然后把 `build/web/` 复制到 `/root/.openclaw/canvas/documents/life-game/`。
